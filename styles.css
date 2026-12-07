@@ -37,6 +37,10 @@ a:focus {
     border: 2px solid #FF5722;
 }
 
+a:active {
+    color: purple;
+}
+
 .todo-list {
     list-style-type: none;
     padding: 0px;
